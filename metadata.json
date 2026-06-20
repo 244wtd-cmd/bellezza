@@ -1,0 +1,6 @@
+{
+  "name": "Bellezza",
+  "description": "متجر إلكتروني متكامل وعصري بألوان الذهبي والوردي، يتميز بلوحة تحكم متطورة، ونظام إدارة طلبات (CRM) مدمج باستخدام Firebase، مع دعم التبديل بين المظهرين الداكن والفاتح.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
